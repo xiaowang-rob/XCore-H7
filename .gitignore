@@ -1,0 +1,7 @@
+/.aws/
+/.agents/
+/.codex/
+.env
+.env.*
+!.env.example
+/XCore-H7-initial.bundle
